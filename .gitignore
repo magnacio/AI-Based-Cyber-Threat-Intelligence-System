@@ -1,0 +1,12 @@
+# Ignore Python caches and virtual environments
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Ignore database credentials
+.env
+
+# Ignore large datasets (NSL-KDD)
+*.csv
+*.dataset
